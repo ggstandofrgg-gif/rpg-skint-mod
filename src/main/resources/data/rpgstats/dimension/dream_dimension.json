@@ -1,0 +1,11 @@
+{
+  "type": "rpgstats:dream_dimension",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "rpgstats:dream_dimension",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "minecraft:the_end"
+    }
+  }
+}

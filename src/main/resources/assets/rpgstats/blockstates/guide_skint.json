@@ -1,0 +1,6 @@
+{
+  "variants": {
+    "cleaned=false": { "model": "rpgstats:block/guide_skint_corrupted" },
+    "cleaned=true":  { "model": "rpgstats:block/guide_skint_clean" }
+  }
+}

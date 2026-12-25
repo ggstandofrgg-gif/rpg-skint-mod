@@ -15,8 +15,8 @@ public class ModSkintRegistry {
     public static final DeferredRegister<Item> ITEMS =
             DeferredRegister.create(ForgeRegistries.ITEMS, RpgStatsMod.MOD_ID);
     public static final DeferredRegister<BlockEntityType<?>> BLOCK_ENTITIES =
-            DeferredRegister.create(ForgeRegistries.BLOCK_ENTITIES, RpgStatsMod.MOD_ID);
-
+            DeferredRegister.create(ForgeRegistries.BLOCK_ENTITY_TYPES, RpgStatsMod.MOD_ID);
+    
     public static final RegistryObject<Block> GUIDE_SKINT = BLOCKS.register("guide_skint",
             GuideSkintBlock::new);
 
